@@ -6,7 +6,6 @@
 <a href="https://linkedin.com/in/anishnsut" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anishnsut" height="30" width="40" /></a>
 <a href="https://kaggle.com/anishtripathi123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="anishtripathi123" height="30" width="40" /></a>
 <a href="https://medium.com/@tripathianish12" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@tripathianish12" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/anisht01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="anisht01" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
