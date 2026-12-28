@@ -22,7 +22,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 </tr>
 <tr>
 <td width="34%" align="center" valign="middle">
-<a href="https://aitwinavatar-frontend.vercel.app/"><img src="assets/ai-twin-answer.jpg" alt="AI Twin answering a question about my AI and ML experience" width="100%"></a>
+<a href="https://aitwinavatar-frontend.vercel.app/"><img src="assets/ai-twin-avatar.jpg" alt="AI Twin, the avatar screen" width="100%"></a>
 </td>
 <td valign="middle">
 <h3>AI Twin Avatar</h3>
