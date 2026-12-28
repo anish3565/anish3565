@@ -1,12 +1,26 @@
-<h1 align="center">Hi 👋, I'm Anish Tripathi</h1>
-<h3 align="center">Passionate about data-driven intelligence, transforming data across its lifecycle — from collection to prediction.</h3>
+# Hi, I'm Anish Tripathi
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/anishnsut" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anishnsut" height="30" width="40" /></a>
-<a href="https://kaggle.com/anishtripathi123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="anishtripathi123" height="30" width="40" /></a>
-<a href="https://medium.com/@tripathianish12" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@tripathianish12" height="30" width="40" /></a>
-</p>
+**AI/ML engineer in New Delhi. I build LLM apps and the pipelines that ship them.**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or remote.
+
+### Projects
+
+| Project | What it does |
+|---|---|
+| [AI Twin Avatar](https://github.com/anish3565/AI_Twin_Avatar) · [try it](https://aitwinavatar-frontend.vercel.app/) | Answers recruiters' questions about me by avatar, voice or text |
+| [DayBundle](https://www.daybundle.app) · [try it](https://www.daybundle.app) | App for tracking projects and saving ideas, with a public demo |
+| [Thinkwrong](https://www.youtube.com/@thinkwrong.science) | Automated pipeline that writes, checks, renders and publishes YouTube videos, with my approval |
+| [Product Research AI Agent](https://github.com/anish3565/product-research-ai-agent) | CrewAI agents and patent search on local models |
+| [NLP Sentinel](https://github.com/anish3565/NLP_Sentinel_Mlops) · [walkthrough](https://youtu.be/B0-Jx-8aWn8) | Sentiment analysis from training to monitoring on AWS EKS |
+| [Vehicle Insurance MLOps](https://github.com/anish3565/Vehicle_Insurance_MLOps_Pipeline) | Predicts customer response, deployed through Docker CI/CD |
+
+### Skills
+
+- **GenAI:** RAG, CrewAI, Gemini, Groq, Ollama, OpenSearch
+- **MLOps:** DVC, MLflow, Docker, Kubernetes, Terraform, AWS, GitHub Actions, Prometheus, Grafana
+- **Code and data:** Python, SQL, FastAPI, TypeScript, Next.js, Postgres, MongoDB, pandas, scikit-learn
+
+### Connect
+
+[LinkedIn](https://linkedin.com/in/anishnsut) · [Kaggle](https://kaggle.com/anishtripathi123) · [Medium](https://medium.com/@tripathianish12)
