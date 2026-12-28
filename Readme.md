@@ -4,7 +4,7 @@
 
 Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or remote.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/anishtri/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/anishtri/) [![Email](https://img.shields.io/badge/Email-24292f?style=for-the-badge)](mailto:anish.tripathi.work@gmail.com)
 
 ### Featured projects
 
