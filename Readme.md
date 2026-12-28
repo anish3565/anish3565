@@ -1,4 +1,4 @@
-# Hi, I'm Anish Tripathi
+<img src="assets/banner.png" alt="Anish Tripathi, AI/ML Engineer: GenAI and MLOps" width="100%">
 
 **AI/ML engineer in New Delhi. I build LLM apps and the pipelines that ship them.**
 
