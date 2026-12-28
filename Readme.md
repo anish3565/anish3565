@@ -8,23 +8,33 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="30%" valign="top">
 <a href="https://www.daybundle.app"><img src="assets/daybundle.jpg" alt="DayBundle demo, the ideas screen" width="100%"></a>
-<br><b>DayBundle</b><br>
+</td>
+<td valign="top">
+<b>DayBundle</b><br>
 Ideas, notes, projects and files in one app, with a public demo.<br>
 <sub>Next.js · Supabase · Gemini</sub><br>
 <a href="https://www.daybundle.app"><img src="https://img.shields.io/badge/App-2ea44f?style=flat-square" alt="App"></a> <a href="https://www.youtube.com/@daybundle"><img src="https://img.shields.io/badge/YouTube-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="30%" valign="top">
 <a href="https://aitwinavatar-frontend.vercel.app/"><img src="assets/ai-twin.jpg" alt="AI Twin demo, the avatar screen" width="100%"></a>
-<br><b>AI Twin Avatar</b><br>
+</td>
+<td valign="top">
+<b>AI Twin Avatar</b><br>
 Answers recruiters' questions about me by avatar, voice or text.<br>
 <sub>LLM APIs · Postgres · Vercel</sub><br>
 <a href="https://aitwinavatar-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2ea44f?style=flat-square" alt="Live demo"></a> <a href="https://github.com/anish3565/AI_Twin_Avatar"><img src="https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="30%" valign="top">
 <a href="https://www.youtube.com/@thinkwrong.science"><img src="assets/thinkwrong.jpg" alt="A published Thinkwrong Short" width="100%"></a>
-<br><b>Thinkwrong</b><br>
+</td>
+<td valign="top">
+<b>Thinkwrong</b><br>
 Writes, checks, renders and publishes videos, with my approval.<br>
 <sub>Python · GitHub Actions · ffmpeg</sub><br>
 <a href="https://www.youtube.com/@thinkwrong.science"><img src="https://img.shields.io/badge/YouTube-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
