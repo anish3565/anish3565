@@ -11,7 +11,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 <table>
 <tr>
 <td width="34%" align="center" valign="middle">
-<a href="https://www.daybundle.app"><img src="assets/daybundle.jpg" alt="DayBundle demo, the ideas screen" width="180"></a>
+<a href="https://www.daybundle.app"><img src="assets/daybundle.jpg" alt="DayBundle demo, the ideas screen" width="100%"></a>
 </td>
 <td valign="middle">
 <h3>DayBundle</h3>
@@ -22,7 +22,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 </tr>
 <tr>
 <td width="34%" align="center" valign="middle">
-<a href="https://aitwinavatar-frontend.vercel.app/"><img src="assets/ai-twin.jpg" alt="AI Twin demo, the avatar screen" width="180"></a>
+<a href="https://aitwinavatar-frontend.vercel.app/"><img src="assets/ai-twin.jpg" alt="AI Twin demo, the avatar screen" width="100%"></a>
 </td>
 <td valign="middle">
 <h3>AI Twin Avatar</h3>
@@ -33,7 +33,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 </tr>
 <tr>
 <td width="34%" align="center" valign="middle">
-<a href="https://www.youtube.com/@thinkwrong.science"><img src="assets/thinkwrong-pipeline.png" alt="Thinkwrong pipeline: script, check, render, approve, publish" width="180"></a>
+<a href="https://www.youtube.com/@thinkwrong.science"><img src="assets/thinkwrong-pipeline.png" alt="Thinkwrong pipeline: script, check, render, approve, publish" width="100%"></a>
 </td>
 <td valign="middle">
 <h3>Thinkwrong</h3>
