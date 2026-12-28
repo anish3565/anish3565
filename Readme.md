@@ -23,4 +23,4 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 
 ### Connect
 
-[LinkedIn](https://linkedin.com/in/anishnsut)
+[LinkedIn](https://www.linkedin.com/in/anishtri/)
