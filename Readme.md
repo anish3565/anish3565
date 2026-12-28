@@ -4,7 +4,7 @@
 
 Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or remote.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/anishtri/) [![Email](https://img.shields.io/badge/Email-24292f?style=for-the-badge)](mailto:anish.tripathi.work@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTUgMi41YTIuNCAyLjQgMCAxIDEgMCA0LjggMi40IDIuNCAwIDAgMSAwLTQuOHpNMTAgOWgzLjh2MS43Yy42LTEgMi0yIDMuOS0yIDMuMiAwIDQuMyAyIDQuMyA1LjN2N2gtNHYtNi40YzAtMS42LS4zLTIuOC0xLjktMi44cy0yLjEgMS4yLTIuMSAyLjlWMjFoLTR6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/anishtri/) [![Email](https://img.shields.io/badge/Email-24292f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgNGgyMHYxNkgyem0yLjQgMkwxMiAxMS42IDE5LjYwMCA2ek00IDguMzAwVjE4aDE2VjguMzAwbC04IDUuOTAweiIgZmlsbC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B)](mailto:anish.tripathi.work@gmail.com)
 
 ### Featured projects
 
@@ -17,7 +17,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 <h3>DayBundle</h3>
 <p>Ideas, notes, projects and files in one app, with a public demo.</p>
 <p><sub>Next.js · Supabase · Gemini</sub></p>
-<p><a href="https://www.daybundle.app"><img src="https://img.shields.io/badge/App-2ea44f?style=flat-square" alt="App"></a> <a href="https://www.youtube.com/@daybundle"><img src="https://img.shields.io/badge/YouTube-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a></p>
+<p><a href="https://www.daybundle.app"><img src="https://img.shields.io/badge/App-2ea44f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgM2g4djhIM3ptMTAgMGg4djhoLTh6TTMgMTNoOHY4SDN6bTEwIDBoOHY4aC04eiIvPjwvc3ZnPg%3D%3D" alt="App"></a> <a href="https://www.youtube.com/@daybundle"><img src="https://img.shields.io/badge/YouTube-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a></p>
 </td>
 </tr>
 <tr>
@@ -28,7 +28,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 <h3>AI Twin Avatar</h3>
 <p>Answers recruiters' questions about me by avatar, voice or text.</p>
 <p><sub>LLM APIs · Postgres · Vercel</sub></p>
-<p><a href="https://aitwinavatar-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2ea44f?style=flat-square" alt="Live demo"></a> <a href="https://github.com/anish3565/AI_Twin_Avatar"><img src="https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github&logoColor=white" alt="Code"></a></p>
+<p><a href="https://aitwinavatar-frontend.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2ea44f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTYgM2wxNSA5LTE1IDl6Ii8%2BPC9zdmc%2B" alt="Live demo"></a> <a href="https://github.com/anish3565/AI_Twin_Avatar"><img src="https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github&logoColor=white" alt="Code"></a></p>
 </td>
 </tr>
 <tr>
