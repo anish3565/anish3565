@@ -51,6 +51,7 @@ Open to AI/ML, AI Engineer and Data Engineer roles in Delhi NCR, Bengaluru or re
 | **NLP Sentinel**<br>Sentiment analysis from training to monitoring on AWS EKS | [![Code](https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/anish3565/NLP_Sentinel_Mlops) [![Walkthrough](https://img.shields.io/badge/Walkthrough-ff0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/B0-Jx-8aWn8) |
 | **Product Research AI Agent**<br>CrewAI agents and patent search on local models | [![Code](https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/anish3565/product-research-ai-agent) |
 | **Vehicle Insurance MLOps**<br>Predicts customer response, deployed through Docker CI/CD | [![Code](https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/anish3565/Vehicle_Insurance_MLOps_Pipeline) |
+| **Toolbox**<br>Finds free developer tools daily and ranks them for my projects | Private code |
 
 ### Skills
 
